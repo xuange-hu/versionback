@@ -6,20 +6,22 @@
 
 ```bash
 cd versionback
-python -m pip install -e .
+python -m pip install "versionback @ git+https://github.com/xuange-hu/versionback@v1"
 python -m versionback --before config/before.json --after config/after.json
 python -m versionback --before config/before.json --after config/after.json --format json
 python -m versionback --before config/before.json --after config/after.json --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 versionback report
   scanned   : 1
   findings  : 2
-  [critical  ] VB001 after.json:2 version regressed on update
+  [critical] VB001 after.json:2 version regressed on update
              evidence: 2.4.0 -> 1.9.0
+  [high    ] VB003 after.json:2 version went backwards then forwards
+             evidence: history=['1.0.0', '1.9.0', '2.4.0', '1.9.0']
 ```
 
 ## 规则表
