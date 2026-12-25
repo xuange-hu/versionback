@@ -1,5 +1,8 @@
 # versionback
 
+
+[![ci](https://github.com/xuange-hu/versionback/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/versionback/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/versionback/releases/tag/v1)
+
 **「更新」把版本从 2.4 退回 1.9，旧漏洞重新开门。versionback 用语义版本比较找出披着「更新」外衣的倒退。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
